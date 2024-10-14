@@ -1,4 +1,4 @@
-![](https://github.com/CMPUT301F24quokka/quokka-event/blob/f948615c6ba43edf9812d695812ec7102fbc5660/CRC%20cards/301_CRC.drawio.svg)
+![](https://github.com/CMPUT301F24quokka/quokka-event/blob/8a6ee98e96c952a0ada8cbf28394473558a6b906/CRC%20cards/301_CRC.drawio.svg)
 
 # CRC cards basic idea
 
