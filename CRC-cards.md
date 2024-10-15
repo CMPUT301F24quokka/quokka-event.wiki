@@ -1,7 +1,7 @@
 ![](https://github.com/CMPUT301F24quokka/quokka-event/blob/8a6ee98e96c952a0ada8cbf28394473558a6b906/CRC%20cards/301_CRC.drawio.svg)
 
 # CRC cards basic idea
-
+### Credits: Simon Nakatsu, Ben Kelati, Soaiba Nur
 ## **Classes**
 ## * Entrant, Organizer, and Admin are individual classes that can track and manage events with varying level of permissions.
 ## * Events are classes that carry details of the event (Title, Date, QR code, etc.) and have Waitlist and Entrant list to keep track of entrants who have been joined the waitlist and those who have been selected.
