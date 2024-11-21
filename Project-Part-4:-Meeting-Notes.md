@@ -15,3 +15,30 @@ Phone check: limit to 10 digits)
 - Also not a story, but you should be checking you are  not changing the event capacity and waitlist capacity while there are people accepted vs invited. 
 - take meeting notes, both inside and outside the lab. Will be expected for part 4, not so much part 3. 
 
+Nov 20 Scrum:
+
+Fixing the comments from the demo:
+The rest of the week
+- automatically generate the QR code when an event is made (Myla) 
+- Sohan input validation (Sohan) 
+- Admin should have the same landing page with an additional button (Simon)
+- don’t display unjoined events (Soaiba) 
+- Editing an event isn’t a story, but we should be able to (Sohan (not a priority))
+
+To do this week (by the end of the weekend):
+US 02.02.01 (Myla)
+US 02.07.02 (Myla)
+US 02.07.03 (Myla)
+US 02.05.01 (Myla)
+US 02.01.01 (Myla)
+US 02.04.01 (Myla)
+US 03.07.01 (Simon)
+Create database queries for admin functionality (Siamon)
+US 02.02.01 (Sohan, Daniel)
+US 03.01.01 (Simon)
+US 02.05.02 (Simon, Sohan)
+
+Additional Notes:
+- Need to update Soaiba
+- Soaiba to assign herself to a couple user stories from the to-do list
+
