@@ -58,3 +58,13 @@ Until Wednesday:
 - Soaiba: Entrant notifications
 - Sohan: Map of where entrants are from
 - Sridhar: pls let us know what you can/want to work on of the stories remaining. If you can’t find a story you can take pls work on UI tests until Wednesday.
+
+**LAB -> Nov 27**
+Meeting w Carlin:
+- QR code should be made so that it will not link to the event anymore once scanned
+- demo app for 4 mins, 2 mins for setup & questions
+- present basic app functionality 
+- junit tests should be for anything that is not ui or db related 
+- ui tests should be more for functionality
+- if the ui tests aren’t passing that’s okay, just make sure we have them 
+- make sure to have parameter descriptions in the javadoc
