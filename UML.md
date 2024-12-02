@@ -1,3 +1,3 @@
-![QuokkaUML](https://github.com/user-attachments/assets/c7786ef2-f543-4098-8134-98c76c477145)
+![QuokkaUML](![](https://github.com/CMPUT301F24quokka/quokka-event/blob/65958def811ac3c911cb90a9110f93a7575c28c1/doc/QuokkaUML.drawio.svg))
 
 ## Credits: Myla Yambao, Simon Nakatsu, Soaiba Nur
