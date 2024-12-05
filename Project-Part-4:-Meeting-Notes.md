@@ -68,3 +68,22 @@ Meeting w Carlin:
 - ui tests should be more for functionality
 - if the ui tests aren’t passing that’s okay, just make sure we have them 
 - make sure to have parameter descriptions in the javadoc
+
+**LAB -> Nov 27
+Scrum
+What has been accomplished since last meeting
+- Facility deletion
+- Working on implementing lottery
+- removing unjoined
+- Testing
+- Geolocation
+- Organizer sending notifications
+- Organizer viewing participants
+
+What will be worked on before Sunday
+- Daniel: image upload and storing, QR code fix
+- Simon: lottery and cancel users that didn’t accept 
+- Myla: fix static Invited, Accepted, Cancelled, Waiting, poster upload, QR code fix
+- Soiaba: User end of notifications, tool bar fixes, populating the db with stuff for the presentation
+- Sridhar: UML , javadocs, ui tests, input validation
+- Sohan: Geolocation
