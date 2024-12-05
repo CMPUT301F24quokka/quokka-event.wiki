@@ -69,7 +69,7 @@ Meeting w Carlin:
 - if the ui tests aren’t passing that’s okay, just make sure we have them 
 - make sure to have parameter descriptions in the javadoc
 
-**LAB -> Nov 27
+**LAB -> Nov 27**
 Scrum
 What has been accomplished since last meeting
 - Facility deletion
